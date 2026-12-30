@@ -1,8 +1,11 @@
-Sons gravados do jogo (sons.bin), todos em dominio publico (CC0 1.0):
+Sons gravados do jogo (sons.bin), todos em dominio publico (CC0 1.0), menos o do guaxinim, que esta no fim:
 - Door Open, Door Close Set, de qubodup: https://opengameart.org/content/door-open-door-close-set
 - 100 CC0 metal and wood SFX, de rubberduck: https://opengameart.org/content/100-cc0-metal-and-wood-sfx
 - 100 CC0 SFX, de rubberduck: https://opengameart.org/content/100-cc0-sfx
 - 75 CC0 breaking / falling / hit SFX, de rubberduck: https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
 - Dog Snarl Grunt Grumble, de qubodup: https://opengameart.org/content/dog-snarl-grunt-grumble
+- Baby Animals Sounds Pack: https://opengameart.org/content/baby-animals-sounds-pack
 - Zombies Sound Pack, de artisticdude: https://opengameart.org/content/zombies-sound-pack
+Com credito obrigatorio (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/):
+- Raccoon Chatter, de jnargus: https://opengameart.org/content/raccoon-chatter
 Cortados e acertados no volume para este jogo.
