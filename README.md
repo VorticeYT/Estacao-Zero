@@ -2,7 +2,7 @@
 
 Jogo de sobrevivência zumbi, para jogar sozinho ou com até 3 amigos.
 
-**Versão 0.48.0**
+**Versão 0.49.0**
 
 - [Baixar para Android](https://github.com/VorticeYT/Estacao-Zero/raw/main/EstacaoZero.apk)
 
