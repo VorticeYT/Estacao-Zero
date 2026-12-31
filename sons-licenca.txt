@@ -6,6 +6,11 @@ Sons gravados do jogo (sons.bin), todos em dominio publico (CC0 1.0), menos o do
 - Dog Snarl Grunt Grumble, de qubodup: https://opengameart.org/content/dog-snarl-grunt-grumble
 - Baby Animals Sounds Pack: https://opengameart.org/content/baby-animals-sounds-pack
 - Zombies Sound Pack, de artisticdude: https://opengameart.org/content/zombies-sound-pack
+- Train Horn passenger - long blast (Electric Multiple Unit).mp3, de JotrainG: https://freesound.org/people/JotrainG/sounds/647667
+- Fire, Campfire, Bonfire, de yaros_nov: https://freesound.org/people/yaros_nov/sounds/434026
+- fire-whoosh.wav, de hnhnh: https://freesound.org/people/hnhnh/sounds/244926
+- Car Alarm in Parking Structure.wav, de erkanozan: https://freesound.org/people/erkanozan/sounds/51747
+- Tire.ogg, de egomassive: https://freesound.org/people/egomassive/sounds/536769
 Com credito obrigatorio (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/):
 - Raccoon Chatter, de jnargus: https://opengameart.org/content/raccoon-chatter
 Cortados e acertados no volume para este jogo.
