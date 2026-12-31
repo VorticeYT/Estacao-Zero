@@ -5,7 +5,7 @@
 :root{--papel:#e9e2d0;--fosco:#a89f8b;--tinta:#1b1916;--amb:#dba23c;--san:#b3321f;--pain:rgba(24,22,19,.82);--lin:rgba(233,226,208,.17)}
 *{box-sizing:border-box;margin:0;accent-color:var(--amb)}[hidden]{display:none!important}html,body{height:100%;overflow:hidden;background:var(--tinta);color:var(--papel);font:15px/1.4 "Segoe UI",Roboto,system-ui,sans-serif;user-select:none;-webkit-user-select:none;touch-action:none}
 select{background:#15130f;border:1px solid var(--lin);padding:7px 9px;border-radius:3px}button,input,select{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}:focus-visible{outline:2px solid var(--amb);outline-offset:2px}
-#tela{position:fixed;inset:0;width:100%;height:100%;display:block}.jogando #tela{cursor:crosshair}
+#tela,#telaV{position:fixed;inset:0;width:100%;height:100%;display:block}#telaV{pointer-events:none}#telaV[hidden]{display:none}.espelho>:not(#tela){display:none!important}.jogando #tela{cursor:crosshair}
 #dano{position:fixed;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(ellipse at center,transparent 40%,rgba(150,20,10,.65))}
 h1{font:400 clamp(46px,8vw,92px)/.86 Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;text-transform:uppercase;letter-spacing:.01em}h1 span{color:var(--amb)}
 #abrindo .logo img{display:block;width:min(70vw,460px);height:auto}
