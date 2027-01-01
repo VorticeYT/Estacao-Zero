@@ -11,6 +11,9 @@ Sons gravados do jogo (sons.bin), todos em dominio publico (CC0 1.0), menos o do
 - fire-whoosh.wav, de hnhnh: https://freesound.org/people/hnhnh/sounds/244926
 - Car Alarm in Parking Structure.wav, de erkanozan: https://freesound.org/people/erkanozan/sounds/51747
 - Tire.ogg, de egomassive: https://freesound.org/people/egomassive/sounds/536769
+- explosion.2.wav, de alienbomb: https://freesound.org/people/alienbomb/sounds/39069
+- 155436 pialambourghini berlinwaterpump.ogg, de pialambourghini: https://commons.wikimedia.org/wiki/File:155436_pialambourghini_berlinwaterpump.ogg
+- 40 CC0 water / splash / slime SFX, de rubberduck: https://opengameart.org/content/40-cc0-water-splash-slime-sfx
 Com credito obrigatorio (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/):
 - Raccoon Chatter, de jnargus: https://opengameart.org/content/raccoon-chatter
 Cortados e acertados no volume para este jogo.
